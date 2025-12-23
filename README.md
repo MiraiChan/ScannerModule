@@ -71,6 +71,6 @@ A short screencast demonstrating QR code scanning failed:
 https://github.com/user-attachments/assets/c8ea35cb-cfae-462c-87e6-11de26e37486
 
 ## Figma 
-[Watch](https://www.figma.com/design/YRhRhSmUwewZ1XGPGXDCs8/%D0%91%D1%8E%D0%B4%D0%B6%D0%B5%D1%82--%D0%90%D0%BA%D1%83%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-?node-id=5174-30913&p=f)
+[Watch](https://www.figma.com/design/YRhRhSmUwewZ1XGPGXDCs8/%D0%91%D1%8E%D0%B4%D0%B6%D0%B5%D1%82--%D0%90%D0%BA%D1%83%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-?node-id=5174-30913&p=)
 
 
